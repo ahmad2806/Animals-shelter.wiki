@@ -15,3 +15,20 @@ The application will be developed in an agile(scrum) software development proces
 * release sprint get evaluation from client (changes if needed) - iterations till the project is done 
 
 # Time Schedule
+
+| # | Task               | Evaluated Duration|
+|---|---------------------------------|------------|
+| 1 | Initial Requirements according to client	           | 2 days |
+| 2 | Learning to work with ionic           | 4 days |
+| 3 | Initial Design and Documentation	           | 3 days |	
+| 4 $ |  Initial prototype	           | 4 days |
+| 5 | Creating Server & DB	           | 7 days |
+| 6 | final Design - Documentation & graphs [after prototype feedback]	           | 5 days |
+| 7 | GUI for product (no func-[after prototype feedback] itr0	          | 10 days |
+| 8  | final Design feedback and changes 		           | review 5 days |
+| - | Loop-- (1-5 till - 14-6)           | --|
+| 9 |iteration duration (4 iterations)	          | 12 days |
+| 10 | Test release send for feedback/changes 		           | 3 days |
+| - | go to loop |---|
+| 11 | Finalize product - last changes if needed (last iteration)	 |14 days|
+| 12 | Product Lunch	 |1 day|
