@@ -19,7 +19,7 @@ The application will be developed in an agile(scrum) software development proces
 | # | Task               | Evaluated Duration|
 |---|---------------------------------|------------|
 | 1 | Initial Requirements according to client	           | 2 days |
-| 2 | Learning to work with ionic           | 4 days |
+| 2 | Learning to work with Angular2           | 4 days |
 | 3 | Initial Design and Documentation	           | 3 days |	
 | 4 |  Initial prototype	           | 4 days |
 | 5 | Creating Server & DB	           | 7 days |
