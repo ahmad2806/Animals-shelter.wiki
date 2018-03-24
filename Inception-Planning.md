@@ -37,11 +37,11 @@ The application will be developed in an agile(scrum) software development proces
 # Risks
 | Risk | Severity               |  Response|
 |-----------------------|----------------|---------------------------------------------------------------------------------------------------------------------------------------|
-|team Collaboration | Medium|before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.|
+| team Collaboration | Medium |before starting a sprint will do a fast members meeting and divide the missions according to preference and skill. |
 
-|lack of experience| High |in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience.|
+| lack of experience| High |in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience. |
 
-|### bigger project then expected (Limited time) :|Medium|in the meeting with the client we will discuss project's Priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.|
+| bigger project then expected (Limited time) | Medium |in the meeting with the client we will discuss project's Priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed. |
 
 # Development & Tools & Deployment
 * angular2 , (html,css,TypeScript)--[visual code] 
