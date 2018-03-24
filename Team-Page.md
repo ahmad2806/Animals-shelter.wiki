@@ -9,7 +9,7 @@
 [![](https://avatars2.githubusercontent.com/u/33287544?s=120&v=4)](https://github.com/montaserja)
 
 # Diversity
-All team members are from different location, different skills , different ages(range 21-26) , different experiences.
+All team members are from different location, different skills , different ages(range 22-24) , different experiences.
 ## Education & Location
  3 team members lived and raised in East Jerusalem ,1 team members lived and raised in the north, 1 member lived in several locations, we all studied in different schools (American, Greek, Arabic,Jewish , public ,private ).
 ## Skills & Experiences
