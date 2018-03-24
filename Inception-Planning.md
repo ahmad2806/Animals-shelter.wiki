@@ -35,8 +35,9 @@ The application will be developed in an agile(scrum) software development proces
 | 13 | Product Lunch	 |1 day|
 
 # Risks
-* team Collaboration :
-before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.
+| Risk | Severity               |  Response|
+|-----------------------|----------------|--------------------------------------------------------------|
+|* team Collaboration : | Medium|before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.|
 
 * lack of experience :
 in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience
