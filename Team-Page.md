@@ -18,7 +18,7 @@ Every team member contributes a different skill & experience such as [DB, web de
 The client is a non-profit organization called: ["צער בעלי חיים"](http://jspca.org.il/)
 ***
 
-is an - independent organization operating in Jerusalem and its environs for more than 75 years, and in recent years has been active in the management field. The organization is based on a small team of workers and the activities of more than 200 volunteers who won the Mayor this year for excellence in volunteering.
+It is an - independent organization operating in Jerusalem and its environs for more than 75 years, and in recent years has been active in the management field. The organization is based on a small team of workers and the activities of more than 200 volunteers who won the Mayor this year for excellence in volunteering.
 (all the project employees are volunteers).
 # Project initiator
 Azrieli College of Engineering Jerusalem
