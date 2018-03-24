@@ -16,6 +16,7 @@ All team members are from different location, different skills , different ages(
 Every team member contributes a different skill & experience such as [DB, web design , SP applications, android , java , linux/windows , photoshop , server side programming] and non-programming skills such as [leadership ,enthusiasm, humor, Raise morale] when combined with team effort makes this team: as **one unit**.
 # Client
 The client is a non-profit organization called: ["צער בעלי חיים"](http://jspca.org.il/) 
+
 is an - independent organization operating in Jerusalem and its environs for more than 75 years, and in recent years has been active in the management field. The organization is based on a small team of workers and the activities of more than 200 volunteers who won the Mayor this year for excellence in volunteering.
 (all the project employees are volunteers).
 # Project initiator
