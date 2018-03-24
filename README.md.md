@@ -36,9 +36,9 @@ This project is developed as part of the requirements for a [software engineerin
 
 Please visit our wiki for furthur project info: 
 
-### [User Manual](../../wiki/user-manual) (empty for now)
+### [User Manual](https://github.com/ahmad2806/Animals-shelter/wiki/User Manual) (empty for now)
 
-### [Team Page](../../wiki/team)
+### [Team Page](https://github.com/ahmad2806/Animals-shelter/wiki/Team-Page)
 
 ### Project Documents
 - [Project Idea](docs/idea.pdf) ([Presentation](docs/idea-slides.pdf))
