@@ -56,4 +56,4 @@ Heroku
 git/github
 
 # Diagram
-![project logo (this one for is taken from basecamp - a project management service)](https://postimg.org/image/43r4902tn/)
+
