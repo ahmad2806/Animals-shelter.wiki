@@ -32,3 +32,28 @@ The application will be developed in an agile(scrum) software development proces
 | - | go to loop |---|
 | 11 | Finalize product - last changes if needed (last iteration)	 |14 days|
 | 12 | Product Lunch	 |1 day|
+
+# Risks
+* team Collaboration :
+before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.
+
+* lack of experience :
+in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience
+
+* bigger project then expected (Limited time) :
+in the meeting with the client we will discuss project's Priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.
+
+# Development & Tools & Deployment
+* angular2 , (html,css,TypeScript)--[visual code] 
+* Server Side - Node JavaScript (deployment) heroku --[Postman]
+* DataBase - Mongo DB - (deployment) mLabs --[Robomongo] 
+
+
+# distribution
+Heroku
+
+# version control
+git/github
+
+# Diagram
+https://postimg.org/image/43r4902tn/
