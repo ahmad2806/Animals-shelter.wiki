@@ -5,7 +5,7 @@ The application will be developed in an agile(scrum) software development proces
 * Create DB that includes volunteers, pets & donors info
 * Create a web application that's allows mangers to check and update the info in the DB    
 * Create a reminder in the app to help mangers to make a contact with their volunteers on certain occasion.
-* Create auto emails sender to send for the donors when they donate.
+* Create auto emails sender to send to the donors when they donate.
 
 # Initial planning & Assessment
 * meeting with the client to - finalize the requirements
