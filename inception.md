@@ -55,4 +55,4 @@ Heroku
 # version control
 git/github
 # Diagram
-![](https://postimg.org/image/43r4902tn/)
+![](https://i.imgur.com/YFtTkFk.png)
