@@ -19,6 +19,17 @@ The application will be developed in an agile(scrum) software development proces
 ![schedule0](https://i.imgur.com/3sH2MhC.png)
 ![schedule1](https://i.imgur.com/PSJiMjN.png)
 ![schedule2](https://i.imgur.com/bj5EOaR.png)
+
+# Risks Management
+|Risk|probability|Description|
+|----|-----------|-----------|
+| Losing Code | low | we will try to commit every critical part of the code on the github|
+| Late New features | medium | we will meet with the client every two weeks in order to know exactly what he needs|
+|Lack of experience| High | in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience|
+|Team Collaboration| low |before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.|
+|bigger project then expected| medium  | in the meeting with the client we will discuss project's Priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.|
+
+
 # Development & Tools & Deployment
 * angular2 , (html,css,TypeScript)--[visual code] 
 * Server Side - Node JavaScript (deployment) heroku --[Postman]
