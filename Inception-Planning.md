@@ -10,6 +10,7 @@ The application will be developed in an agile(scrum) software development proces
 # Initial planning & Assessment
 * meeting with the client to - finalize the requirements
 * team members meeting to choose - coding language , development environment, general DB design,distribution, select preferred missions for each member.
+* team members meeting to know the abilities of each member, to know how to divide the missions and, if new skills is needed to be learned.
 * make sure all team members aware of the technologies used in development
 * manage the sprints by importance and relevance for the release (very important).
 * release sprint get evaluation from client (changes if needed) - iterations till the project is done 
@@ -21,8 +22,8 @@ The application will be developed in an agile(scrum) software development proces
 | 1 | Initial Requirements according to client	           | 2 days |
 | 2 | Learning to work with Angular2           | 4 days |
 | 3 | Learning to work with Mongo DB & node Js         | 6 days |
-| 4 | Initial Design and Documentation	           | 3 days |	
-| 5 |  Initial prototype	           | 4 days |
+| 4 | Initial Design and Documentation	           | 2 days |	
+| 5 | Initial prototype	           | 4 days |
 | 6 | Creating Server & DB	           | 7 days |
 | 7 | final Design - Documentation & graphs [after prototype feedback]	           | 5 days |
 | 8 | GUI for product (no func-[after prototype feedback] itr0	          | 10 days |
@@ -37,10 +38,11 @@ The application will be developed in an agile(scrum) software development proces
 # Risks Management
 | Description of the risk  |probability| Response |
 | -------------------------------- | --------- | --------------- |
-| team Collaboration  | Medium      |before starting a sprint will do a fast members meeting and divide the missions according to preference and skill|
+| team Collaboration  | low      |before starting a sprint will do a fast members meeting and divide the missions according to preference and skill|
 | lack of experience| High| in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience.|
 |  bigger project then expected (Limited time)  | Medium      | in the meeting with the client we will discuss project's Priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.  |
-
+| losing the code  | low      |we will use github to save all the code so the code can be reachable at anytime anywhere|
+| New requirements at the end of the project| low| we will maintain a weekly connection with the client, to make sure that we know every thing he wants at the beginning of the project, and check if what we have done satisfy him |
 # Development & Tools & Deployment
 * angular2 , (html,css,TypeScript)--[visual code] 
 * Server Side - Node JavaScript (deployment) heroku --[Postman]
