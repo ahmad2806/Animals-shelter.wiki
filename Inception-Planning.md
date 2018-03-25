@@ -34,7 +34,7 @@ The application will be developed in an agile(scrum) software development proces
 | 12 | Finalize product - last changes if needed (last iteration)	 |14 days|
 | 13 | Product Lunch	 |1 day|
 
-# Risks
+# Risks Management
 | Description of the risk  |probability| Response |
 | -------------------------------- | --------- | --------------- |
 | team Collaboration  | Medium      |before starting a sprint will do a fast members meeting and divide the missions according to preference and skill|
