@@ -16,7 +16,9 @@ The application will be developed in an agile(scrum) software development proces
 * release sprint get evaluation from client (changes if needed) - iterations till the project is done 
 
 # Time Schedule
-[![Schedule](https://i.imgur.com/7YL3qFC.png)]((https://i.imgur.com/7YL3qFC.png))
+![schedule0](https://i.imgur.com/3sH2MhC.png)
+![schedule1](https://i.imgur.com/PSJiMjN.png)
+![schedule2](https://i.imgur.com/bj5EOaR.png)
 # Development & Tools & Deployment
 * angular2 , (html,css,TypeScript)--[visual code] 
 * Server Side - Node JavaScript (deployment) heroku --[Postman]
