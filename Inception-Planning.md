@@ -21,7 +21,7 @@ The application will be developed in an agile(scrum) software development proces
 ![schedule2](https://i.imgur.com/bj5EOaR.png)
 
 # Risks Management
-|Risk|probability|Description|
+|Risk|probability|Response|
 |----|-----------|-----------|
 | Losing Code | low | we will try to commit every critical part of the code on the github|
 | Late New features | medium | we will meet with the client every two weeks in order to know exactly what he needs|
