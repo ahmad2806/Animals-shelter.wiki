@@ -1,0 +1,26 @@
+# Introduction Document Goals
+This document will describe in detail the software architecture and design of the project.In this document we will describe the structure of the various classes.This document will provide several views of the system design to facilitate communication and understanding of the system. we will intends to capture and pass on the significant architectural and design decisions made for this project.
+
+# Main Goals
+1. Planning the system correctly and efficiently.
+1. Preparation of neat code divided into organized structures.
+1. Checking the correctness of the software design.
+1. Preparing an orderly structure so that we can write a neat code divided into organized structures.
+1. To set an anchor for the readiness of our functional application.
+1. Check the correctness of the structure.
+# Main Product Features & Capabilities
+||Main Capability|Capability Description|Risks Level|
+|---|-------|----|-----|
+|1|Register to the system|Only the admin has the permission to make a new account to a new user|High|
+|2|Login to the system|all the users including the admin must have a username and password |High|
+|3|specify the permission for each user |The admin can add or remove a permission for the new or exist user|medium|
+|4|Add/remove volunteer|The admin or the volunteer manager can add or remove volunteer from the database|medium|
+|5|advanced search|every user can search for a specified thing|Low|
+|6|features|each user has specified features to do except the admin he has all the features|medium|
+|7|create new event |each model has an event feature and the users who can access to this model can add new event|medium|
+|8| reminder |a reminder notification for coming soon events | medium|
+|9|add/remove/edit donor/adopter|the same as the volunteer the user who can access can do several things|Low|
+# Related Documentation
+[Risks Management.](https://github.com/ahmad2806/Animals-shelter/wiki/Inception-Planning#risks-management)
+
+[User manual.](https://github.com/ahmad2806/Animals-shelter/wiki/User-Manual)
