@@ -15,8 +15,8 @@ This document will describe in detail the software architecture and design of th
 |2|Login to the system|all the users including the admin must login to the system  |High|
 |3|specify the permission for each user |The admin can add or remove a permission for the new or exist user|low|
 |4|Add/remove volunteer|The admin or the volunteer manager can add or remove volunteer from the database|medium|
-|5|advanced search|every user can search based on a certain filters|Low|
-|6|add/remove/edit donor/adopter|the same as the volunteer the user who can access can do several things|medium|
+|5|add/remove/edit donor/adopter|the same as the volunteer the user who can access can do several things|medium|
+|6|advanced search|every user can search based on a certain filters|Low|
 |7|create new event |each model has an event feature and the users who can access to this model can add new event|medium|
 |8| reminder |a reminder notification for coming soon events | medium|
 # Related Documentation
