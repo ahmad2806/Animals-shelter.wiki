@@ -23,11 +23,14 @@ The application will be developed in an agile(scrum) software development proces
 # Risks Management
 |Risk|probability|Response|
 |----|-----------|-----------|
+|Too many errors during testing| medium| Too many errors can delay the project |  
+|Working with new tools in an unfamiliar environment| meduim |Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials.|
 | Losing Code | low | we will try to commit every critical part of the code on the github|
 | Late New features | medium | we will meet with the client every two weeks in order to know exactly what he needs|
 |Lack of experience| High | in development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience|
 |Team Collaboration| low |before starting a sprint will do a fast members meeting and divide the missions according to preference and skill.|
 |bigger project then expected| medium  | in the meeting with the client we will discuss project's Priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.|
+
 
 
 # Development & Tools & Deployment
