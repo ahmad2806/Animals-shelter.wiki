@@ -11,15 +11,14 @@ This document will describe in detail the software architecture and design of th
 # Main Product Features & Capabilities
 ||Main Capability|Capability Description|Risks Level|
 |---|-------|----|-----|
-|1|Register to the system|Only the admin has the permission to make a new account to a new user|High|
-|2|Login to the system|all the users including the admin must have a username and password |High|
-|3|specify the permission for each user |The admin can add or remove a permission for the new or exist user|medium|
+|1|Register to the system|The Admin need to be able to register new accounts to the system with certain permission|High|
+|2|Login to the system|all the users including the admin must login to the system  |High|
+|3|specify the permission for each user |The admin can add or remove a permission for the new or exist user|low|
 |4|Add/remove volunteer|The admin or the volunteer manager can add or remove volunteer from the database|medium|
-|5|advanced search|every user can search for a specified thing|Low|
-|6|features|each user has specified features to do except the admin he has all the features|medium|
+|5|advanced search|every user can search based on a certain filters|Low|
+|6|add/remove/edit donor/adopter|the same as the volunteer the user who can access can do several things|medium|
 |7|create new event |each model has an event feature and the users who can access to this model can add new event|medium|
 |8| reminder |a reminder notification for coming soon events | medium|
-|9|add/remove/edit donor/adopter|the same as the volunteer the user who can access can do several things|Low|
 # Related Documentation
 [Risks Management.](https://github.com/ahmad2806/Animals-shelter/wiki/Inception-Planning#risks-management)
 
