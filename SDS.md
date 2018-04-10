@@ -27,3 +27,14 @@ This document will describe in detail the software architecture and design of th
 # UML Modeling
 * [Deployment Diagrams](https://ibb.co/e5Lcjx)
 * [Crc Cards](https://ibb.co/k7ZjxH)
+
+# Persistence
+* Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
+* When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates.
+* Additional maintenance and management will be in the hands at [צער בעלי החיים](http://jspca.org.il/).
+# Non-functional Requirements
+The design suggested in this document is related to the following non-functional requirements:
+* Login connection will not take more than 7 Seconds
+* The admin only can create a new users.
+* Product usage language in Hebrew.
+* every user can enter only certain model except the admin who can enter to all models.
