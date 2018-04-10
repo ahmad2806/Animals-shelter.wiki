@@ -34,6 +34,6 @@ This document will describe in detail the software architecture and design of th
 # Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
 * Login connection will not take more than 7 Seconds
-* The admin only can create a new users.
+* Only The admin can create a new users.
 * Product usage language in Hebrew.
-* every user can enter only certain model except the admin who can enter to all models.
+* every user can enter to a certain models based on the permission the admin gave.
