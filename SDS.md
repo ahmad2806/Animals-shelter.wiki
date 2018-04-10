@@ -24,3 +24,6 @@ This document will describe in detail the software architecture and design of th
 [Risks Management.](https://github.com/ahmad2806/Animals-shelter/wiki/Inception-Planning#risks-management)
 
 [User manual.](https://github.com/ahmad2806/Animals-shelter/wiki/User-Manual)
+# UML Modeling
+* [Deployment Diagrams](https://ibb.co/e5Lcjx)
+* [Crc Cards](https://ibb.co/k7ZjxH)
