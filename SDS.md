@@ -24,7 +24,7 @@ This document will describe in detail the software architecture and design of th
 
 [User manual.](https://github.com/ahmad2806/Animals-shelter/wiki/User-Manual)
 # UML Modeling
-* [Deployment Diagrams](https://ibb.co/e5Lcjx)
+* [Deployment Diagrams](https://ibb.co/niaKhH)
 * [Crc Cards](https://ibb.co/k7ZjxH)
 
 # Persistence
