@@ -24,9 +24,12 @@ This document will describe in detail the software architecture and design of th
 
 [User manual.](https://github.com/ahmad2806/Animals-shelter/wiki/User-Manual)
 # UML Modeling
-* [Deployment Diagrams](https://ibb.co/niaKhH)
-* [Crc Cards](https://ibb.co/c9etSH)
-* [Add volunteer Sequence Diagram ](https://ibb.co/dc1Rex)
+* Deployment Diagrams
+ ![Deployment Diagrams](https://image.ibb.co/j8G39x/Deployment_digram_Page_1.jpg)
+* Crc Cards
+![Crc Cards](https://image.ibb.co/gVSh2H/crc_cards_Page_1.jpg)
+* Add volunteer Sequence Diagram 
+![Add volunteer Sequence Diagram ](https://image.ibb.co/gD4ORc/add_sequenc.jpg)
 
 # Persistence
 * Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
