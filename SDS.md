@@ -26,6 +26,7 @@ This document will describe in detail the software architecture and design of th
 # UML Modeling
 * [Deployment Diagrams](https://ibb.co/niaKhH)
 * [Crc Cards](https://ibb.co/m0VPGc)
+* [Add volunteer Sequence Diagram ](https://ibb.co/dc1Rex)
 
 # Persistence
 * Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
