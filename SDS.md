@@ -27,7 +27,7 @@ This document will describe in detail the software architecture and design of th
 * Deployment Diagrams
  ![Deployment Diagrams](https://image.ibb.co/chuwWc/Deployment_digram_Page_1.jpg)
 * Crc Cards
-![Crc Cards](https://image.ibb.co/gVSh2H/crc_cards_Page_1.jpg)
+![Crc Cards](https://image.ibb.co/kfjMWc/crc_cards_Page_1.jpg)
 * Add volunteer Sequence Diagram 
 ![Add volunteer Sequence Diagram ](https://image.ibb.co/gD4ORc/add_sequenc.jpg)
 
