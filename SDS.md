@@ -34,9 +34,10 @@ This document will describe in detail the software architecture and design of th
 ![Add volunteer Sequence Diagram ](https://image.ibb.co/gD4ORc/add_sequenc.jpg)
 
 # Persistence
-* Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
-* When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates.
-* Additional maintenance and management will be in the hands at [צער בעלי החיים](http://jspca.org.il/).
+*After creating the application(project) by using Angular the information or data that will be needed to save in database will be stored in a list of objects.
+*by installing the Express in VS-Code and Node.js we will create the API and create a webserver that serving the API and create a service.js
+*We will be using the MongoDB Node.js driver to connect from Node.js to MongoDB database.
+*We will be using the MongoDB client to connect to MongoDB database and insert the details to a collection.
 # Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
 * Login connection will not take more than 7 Seconds
