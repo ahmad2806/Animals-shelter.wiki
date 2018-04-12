@@ -44,3 +44,10 @@ The design suggested in this document is related to the following non-functional
 * Only The admin can create a new users.
 * Product usage language in Hebrew.
 * every user can enter to a certain models based on the permission the admin gave.
+# Initial Plaining
+we will checking the application every time we change or add methods
+* opening the website from different browsers and different screens sizes to make sure that the design is working good
+* access as the admin user checking that all the features are working correct
+* make a new user from the admin and check the features they have according to the permission that the admin gave them
+* making sure that the data is saved in the database as original without changing anything
+* checking the reminder and the notifications are working correct for all events type
