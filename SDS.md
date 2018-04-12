@@ -20,7 +20,7 @@ This document will describe in detail the software architecture and design of th
 |7|create new event |each model has an event feature and the users who can access to this model can add new event|medium|
 |8| reminder |a reminder notification for coming soon events | medium|
 # Related Documentation
-[Risks Management.](https://github.com/ahmad2806/Animals-shelter/wiki/Inception-Planning#risks-management)
+[Risks Management.](https://github.com/ahmad2806/Animals-shelter/wiki/Risks-Management#risks-management)
 
 [User manual.](https://github.com/ahmad2806/Animals-shelter/wiki/User-Manual)
 # UML Modeling
