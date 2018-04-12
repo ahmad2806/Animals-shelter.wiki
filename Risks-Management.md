@@ -1,3 +1,4 @@
+# Risks Management  
 |#|Risk|Likely to occur|Steps to reduce risk|Response|Severity|
 |--|--|----------------|---------------------|------|----------|
 |1| Not enough storage at the server | Medium | We will try to reduce the pic size and the resolution before storing it in the DB | we will ask the organization to buy more storage space | Low |
