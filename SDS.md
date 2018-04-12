@@ -34,10 +34,10 @@ This document will describe in detail the software architecture and design of th
 ![Add volunteer Sequence Diagram ](https://image.ibb.co/gD4ORc/add_sequenc.jpg)
 
 # Persistence
-*After creating the application(project) by using Angular the information or data that will be needed to save in database will be stored in a list of objects.
-*by installing the Express in VS-Code and Node.js we will create the API and create a webserver that serving the API and create a service.js
-*We will be using the MongoDB Node.js driver to connect from Node.js to MongoDB database.
-*We will be using the MongoDB client to connect to MongoDB database and insert the details to a collection.
+* After creating the application(project) by using Angular the information or data that will be needed to save in database will be stored in a list of objects.
+* by installing the Express in VS-Code and Node.js we will create the API and create a webserver that serving the API and create a service.js
+* We will be using the MongoDB Node.js driver to connect from Node.js to MongoDB database.
+* We will be using the MongoDB client to connect to MongoDB database and insert the details to a collection.
 # Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
 * Login connection will not take more than 7 Seconds
