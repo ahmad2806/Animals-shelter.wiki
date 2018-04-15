@@ -44,7 +44,7 @@ The design suggested in this document is related to the following non-functional
 * Only The admin can create a new users.
 * Product usage language in Hebrew.
 * every user can enter to a certain models based on the permission the admin gave.
-# Initial Plaining
+# Initial Test Plaining
 we will check the application every time we change or add methods
 * opening the website from different browsers and different screens sizes to make sure that the design is working good
 * access as the admin user checking that all the features are working correct
