@@ -40,10 +40,10 @@ This document will describe in detail the software architecture and design of th
 * We will be using the MongoDB client to connect to MongoDB database and insert the details to a collection.
 # Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
-* Login connection will not take more than 7 Seconds
-* Only The admin can create a new users.
+* Login connection will not take more than 5 Seconds, we less than 10 users that's mean that the table in the database is small and it don't take a long time to search for the user.  
+* Only The admin can create a new users, we show that in the crc card "home".
 * Product usage language in Hebrew.
-* every user can enter to a certain models based on the permission the admin gave.
+* every user can enter to a certain models based on the permission the admin gave, the sequence diagram show an example of that.
 # Initial Test Planing
 we will check the application every time we change or add methods
 * opening the website from different browsers and different screens sizes to make sure that the design is working good
