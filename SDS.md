@@ -55,10 +55,10 @@ when the manager connect to the app by login to the system, if he has permission
 * We will be using the MongoDB client to connect to MongoDB database and insert the details to a collection.
 # Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
-* Login connection will not take more than 7 Seconds
-* Only The admin can create a new users.
+* Login connection will not take more than 7 Seconds (the list of system users is not more that 10 user so it it won't take time to check if the input is right or not ,and the connection to the database not going to take more 2 seconds (we checked that))
+* Only The admin can create a new users.(there going to be a window for the admin only to add new users)
 * Product usage language in Hebrew.
-* every user can enter to a certain models based on the permission the admin gave.
+* every user can enter to a certain models based on the permission the admin gave. (will do that by showing the user what the admin the model that the admin gave permission for and hide  all the rest )
 # Initial Test Planing
 we will check the application every time we change or add methods
 * opening the website from different browsers and different screens sizes to make sure that the design is working good
