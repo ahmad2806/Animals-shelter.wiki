@@ -26,13 +26,28 @@ This document will describe in detail the software architecture and design of th
 # UML Modeling
 * Deployment Diagrams
  ![Deployment Diagrams](https://image.ibb.co/mcDmMn/Deployment_digram_Page_1.jpg)
+ ##  This diagram describes the connection between the front-end and the back-end. 
+when the user want to add new data to the program the web browser sends http request to the server about that changes, and the changes sent to the MongoDB from the server by the API that we will build using node.js 
+
+***
+
 * Crc Cards
 ![Crc Cards](https://image.ibb.co/kfjMWc/crc_cards_Page_1.jpg)
+## These cards describe some of our important classes and the collaboration between them.
+this helped us to understand the relations between classes that we think will help us building the app 
+
+***
+
 * Class Diagram
 ![Class Diagram](https://i.imgur.com/ToeMZtM.png)
+## This class diagram describe how the classes are connected to each other what functions and attributes each one of them has 
+
+***
+
 * Add volunteer Sequence Diagram 
 ![Add volunteer Sequence Diagram ](https://image.ibb.co/gD4ORc/add_sequenc.jpg)
-
+## In this sequence we describe one of our main function that needed in the app, and that to add new volunteer.
+when the manager connect to the app by login to the system, if he has permissions to add new volunteers he can simple fill the required fields and push them to the MongoDB 
 # Persistence
 * After creating the application(project) by using Angular the information or data that will be needed to save in database will be stored in a list of objects.
 * by installing the Express in VS-Code and Node.js we will create the API and create a webserver that serving the API and create a service.js
@@ -40,10 +55,10 @@ This document will describe in detail the software architecture and design of th
 * We will be using the MongoDB client to connect to MongoDB database and insert the details to a collection.
 # Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
-* Login connection will not take more than 5 Seconds, we less than 10 users that's mean that the table in the database is small and it don't take a long time to search for the user.  
-* Only The admin can create a new users, we show that in the crc card "home".
+* Login connection will not take more than 7 Seconds
+* Only The admin can create a new users.
 * Product usage language in Hebrew.
-* every user can enter to a certain models based on the permission the admin gave, the sequence diagram show an example of that.
+* every user can enter to a certain models based on the permission the admin gave.
 # Initial Test Planing
 we will check the application every time we change or add methods
 * opening the website from different browsers and different screens sizes to make sure that the design is working good
