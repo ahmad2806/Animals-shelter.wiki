@@ -25,7 +25,7 @@ This document will describe in detail the software architecture and design of th
 [User manual.](https://github.com/ahmad2806/Animals-shelter/wiki/User-Manual)
 # UML Modeling
 * Deployment Diagrams
- ![Deployment Diagrams](https://image.ibb.co/mcDmMn/Deployment_digram_Page_1.jpg)
+ ![Deployment Diagrams](https://i.imgur.com/0PsoOJE.png)
  ##  This diagram describes the connection between the front-end and the back-end. 
 when the user want to add new data to the program the web browser sends http request to the server about that changes, and the changes sent to the MongoDB from the server by the API that we will build using node.js 
 
