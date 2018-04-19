@@ -1,6 +1,6 @@
 # Iteration 0 - Zero Feature Release
 ## Iteration Goals
-The _**animals Shelter**_ CRM system website will be developed in few rounds first one is the ZFR which describes the missions that we will should do and the status of each mission (done,in progress,review,backlog,ready).
+The _**animals Shelter**_ CRM system website will be developed in few rounds first one is the ZFR which describes the missions that we will should do and the status of each mission (done,in progress,review,backlog,ready) and it's priority.
 the ZFR document contains a list of issues for all iterations and the assignee without product supply.
 
 ## Relevanted Links
