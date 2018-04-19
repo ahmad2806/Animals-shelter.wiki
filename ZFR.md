@@ -1,7 +1,7 @@
 # Iteration 0 - Zero Feature Release
 ## Iteration Goals
 The _**animals Shelter**_ CRM system website will be developed in few rounds first one is the ZFR which describes the missions that we will should do and the status of each mission (done,in progress,review,backlog,ready) and it's priority.
-the ZFR document contains a list of issues for all iterations and the assignee without product supply.
+the ZFR document contains a list of issues for all iterations and the assignee without product supply. and our goals in this task are to plan the main tasks , and to share the tasks between the team members, also to give each task it's priority and assign it to the iteration , and after all that done ,the prototype will be updated.
 
 ## Relevanted Links
 * [Issues](https://github.com/ahmad2806/Animals-shelter/issues)
