@@ -1,5 +1,5 @@
 ## How to get the code
-The code will be on your github page(click [here](https://github.com/ahmad2806/Animals-shelter/tree/master/AS-app)).
+The code will be on your github page [click here](https://github.com/ahmad2806/Animals-shelter/tree/master/AS-app)).
 
 ## Project lisence
 Our code is an open source code with copyrights to JCE.
