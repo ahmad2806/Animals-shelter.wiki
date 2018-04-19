@@ -2,7 +2,10 @@
 ## Iteration Goals
 in this document we will describe the missions that we will should do and the status of each mission (done,in progress....). the goal of this iteration is to build concept of the final product.
 
-## Relevanted Links:
+## Team Roles 
+in this section, you are invited to look at our team page so you can view their skills,we divided the missions on the staff according to each member skills and abilities.
+
+## Relevanted Links
 * [Issues](https://github.com/ahmad2806/Animals-shelter/issues)
 * [Scrum missions  planing](https://github.com/ahmad2806/Animals-shelter/projects/1)
 * [Prototype1](https://docs.google.com/document/d/1zUpbSfy8rfMuqjLTTiIFOUj42KIm_6_Aq8pNpuEOWRA/edit#heading=h.mnqvywfsdctr)
