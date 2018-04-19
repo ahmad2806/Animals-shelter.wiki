@@ -18,9 +18,6 @@ you can also check the [issues](https://github.com/ahmad2806/Animals-shelter/iss
 
 ## Version Control 
 [Repository](https://github.com/ahmad2806/Animals-shelter/tree/master/AS-app)
-
-
-## Documentation
  
 ## Product Backlog
 * [SRS](https://github.com/ahmad2806/Animals-shelter/wiki/srs)
@@ -29,7 +26,6 @@ you can also check the [issues](https://github.com/ahmad2806/Animals-shelter/iss
 * [Development Manual](https://github.com/ahmad2806/Animals-shelter/wiki/Development-Manual)
 
 ## Meeting Summaries
-
 
 ## Process, Methods & Tools
 * Visual Studio Code(angular).
