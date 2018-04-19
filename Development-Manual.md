@@ -14,6 +14,7 @@ for any issue you contact us at omar.b__95@hotmail.com or you can use gitter cha
 we will by using version numbers for example v1.0 which 1 describes the no. of version and 0 describes the bugs that has been fixed.
 
 ## Bug List 
+[Bug Report/List](https://github.com/ahmad2806/Animals-shelter/issues?utf8=%E2%9C%93&q=label%3Abug+is%3AOpen+)
 
 
 
