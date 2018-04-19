@@ -1,7 +1,7 @@
 # Iteration 0 - Zero Feature Release
 ## Iteration Goals
-in this document we will describe the missions that we will should do and the status of each mission (done,in progress,review,backlog,ready).
-the ZFR document contains a list of issues for all iterations and the assignee.
+The _**animals Shelter**_ CRM system website will be developed in few rounds first one is the ZFR which describes the missions that we will should do and the status of each mission (done,in progress,review,backlog,ready).
+the ZFR document contains a list of issues for all iterations and the assignee without product supply.
 
 ## Relevanted Links
 * [Issues](https://github.com/ahmad2806/Animals-shelter/issues)
@@ -20,6 +20,11 @@ you can also check the [issues](https://github.com/ahmad2806/Animals-shelter/iss
 [Repository](https://github.com/ahmad2806/Animals-shelter/tree/master/AS-app)
 
 ## Product Backlog 
+[SRS](https://github.com/ahmad2806/Animals-shelter/wiki/srs)
+[SDS](https://github.com/ahmad2806/Animals-shelter/wiki/sds)
+[User Manual](https://github.com/ahmad2806/Animals-shelter/wiki/user-manual)
+[Development Manual ](https://github.com/ahmad2806/Animals-shelter/wiki/Development-Manual)
+
 
 ## Process, Methods & Tools
 * Visual Studio Code(angular).
