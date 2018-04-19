@@ -13,7 +13,7 @@ _both prototypes includes the initial design,login menu and main-menu._
 _both prototypes doesn't include functionality and database._
 .
 ## Team Roles 
-in this section, you are invited to look at our team page so you can view their skills,we divided the missions on the staff according to each member skills and abilities.
+in this section, you are invited to look at our [team page](https://github.com/ahmad2806/Animals-shelter/wiki/Team-Page) so you can view their skills,we divided the missions on the staff according to each member skills and abilities.
 you can also check the [issues](https://github.com/ahmad2806/Animals-shelter/issues) to whom its assigned.
 
 ## Version Control 
