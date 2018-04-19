@@ -1,0 +1,21 @@
+## How to get the code
+The code will be on your github page(click [here](https://github.com/ahmad2806/Animals-shelter/tree/master/AS-app)).
+
+## Project lisence
+Our code is an open source code with copyrights to JCE.
+
+## Labieres & Files
+bootstrap which we help us in the design.other files will be explained in the code as notes 
+
+## Debug
+for any issue you contact us at omar.b__95@hotmail.com or you can use git chatter.
+
+## New Version 
+we will by using version numbers for example v1.0 which 1 describes the no. of version and 0 describes the bugs that has been fixed.
+
+## Bug List 
+
+
+
+
+
