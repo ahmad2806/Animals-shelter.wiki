@@ -5,6 +5,7 @@ the ZFR document contains a list of issues for all iterations and the assignee.
 
 ## Team Roles 
 in this section, you are invited to look at our team page so you can view their skills,we divided the missions on the staff according to each member skills and abilities.
+you can also check the [issues](https://github.com/ahmad2806/Animals-shelter/issues) to whom its assigned.
 
 ## Relevanted Links
 * [Issues](https://github.com/ahmad2806/Animals-shelter/issues)
