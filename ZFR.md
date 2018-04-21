@@ -36,7 +36,8 @@ In this session we distribute roles of team members, and open a progress table t
 ## Process, Methods & Tools
 * Visual Studio Code(angular).
 * Mongo-Database.
-* Node.js
+* Node.js.
+* Heroku.
 * Bootstrap.
 * Register and sign in Forums.
 
