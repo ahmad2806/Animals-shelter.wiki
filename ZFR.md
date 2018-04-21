@@ -21,6 +21,9 @@ you can also check the [issues](https://github.com/ahmad2806/Animals-shelter/iss
 _both prototypes includes the initial design,login menu and main-menu._
 _both prototypes doesn't include functionality and database._
 
+## User Stories 
+[User Stories](https://docs.google.com/document/d/1zUpbSfy8rfMuqjLTTiIFOUj42KIm_6_Aq8pNpuEOWRA/edit#heading=h.be9xfom66jpf)
+
 ## Product Documentation
 * [SRS](https://github.com/ahmad2806/Animals-shelter/wiki/srs)
 * [SDS](https://github.com/ahmad2806/Animals-shelter/wiki/sds)
