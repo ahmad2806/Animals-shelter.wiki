@@ -5,7 +5,7 @@ The code will be on our github page [click here](https://github.com/ahmad2806/An
 Our code is an open source code with copyrights to JCE.
 
 ## Labieres & Files
-bootstrap which we help us in the design.other files will be explained in the code as notes 
+bootstrap which it helps us in the design.other files will be explained in the code as notes 
 
 ## Debug
 for any issue you contact us at omar.b__95@hotmail.com or you can use gitter chat or opening a bug issue.
