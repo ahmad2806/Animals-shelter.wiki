@@ -8,7 +8,7 @@ Our code is an open source code with copyrights to JCE.
 bootstrap which it helps us in the design.other files will be explained in the code as notes 
 
 ## Debug
-for any issue you contact us at omar.b__95@hotmail.com or you can use gitter chat or opening a bug issue.
+for any issue you contact us at omar.b__95@hotmail.com or you can use [gitter chat](https://gitter.im/ahmad2806/Lobby) or opening a bug issue.
 
 ## New Version 
 we will by using version numbers for example v1.0 which 1 describes the no. of version and 0 describes the bugs that has been fixed.
