@@ -38,7 +38,7 @@ In this session we distribute roles of team members, and open a progress table t
 * Visual Studio Code(angular).
 * Mongo-Database.
 * Node.js.
-* Heroku.
+* Heroku Service.
 * Bootstrap.
 * Register and sign in Forums.
 
