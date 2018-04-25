@@ -55,3 +55,11 @@ In this session we distribute roles of team members, and open a progress table t
 ## Retrospective
 
 We have added and improved functions the design of the system. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
+
+## Process, Methods & Tools
+ The course of work was divided as follows:
+
+* Rewriting the documents to improve the user and developer experience.
+* Prototype testing in order to give the management of the organization an impression.
+
+Methods and tools: In order to enable to test our application we have used firebase
