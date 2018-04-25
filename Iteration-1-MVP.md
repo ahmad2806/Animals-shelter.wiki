@@ -67,3 +67,12 @@ Methods and tools: In order to enable to test our application we have used fireb
 ## Iteration Conclusions
 
 Conclusions Iteration 1: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
+
+## Next Iteration Planning
+[Iteration 2](https://github.com/ahmad2806/Animals-shelter/wiki/Iteration-2---Feature-X)
+1. make the functionality for the features of volunteer model.
+2. make the functionality for the features of adding/remove/edit user.
+3. make the functionality for event features which includes add/invite volunteers/remove.
+4. make the routes for all the application CRM system.
+5. concentrate on add volunteer features which is high priority.**VERY IMPORTANT**
+
