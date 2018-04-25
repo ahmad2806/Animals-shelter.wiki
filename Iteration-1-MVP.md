@@ -62,4 +62,8 @@ We have added and improved functions the design of the system. In addition, we h
 * Rewriting the documents to improve the user and developer experience.
 * Prototype testing in order to give the management of the organization an impression.
 
-Methods and tools: In order to enable to test our application we have used firebase
+Methods and tools: In order to enable to test our application we have used firebase.
+
+## Iteration Conclusions
+
+Conclusions Iteration 1: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
