@@ -48,3 +48,8 @@ we estimate the work will take 1 week.
 
 1. each user will have his username and password so can access the system.
 
+## Meeting Summaries
+
+In this session we distribute roles of team members, and open a progress table to track project tasks. each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
+
+
