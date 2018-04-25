@@ -52,4 +52,6 @@ we estimate the work will take 1 week.
 
 In this session we distribute roles of team members, and open a progress table to track project tasks. each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
 
+##Retrospective
 
+We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
