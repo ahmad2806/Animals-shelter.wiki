@@ -54,4 +54,4 @@ In this session we distribute roles of team members, and open a progress table t
 
 ## Retrospective
 
-We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
+We have added and improved functions the design of the system. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
