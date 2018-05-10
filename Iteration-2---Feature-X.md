@@ -15,3 +15,6 @@
 * creating the functionality for adding volunteer Form with 13 input text required
 * make functionality for Event feature
 
+## Team Roles
+In this section we also divided the mission according to each member skills, you can check the [issues](https://github.com/ahmad2806/Animals-shelter/milestone/3) to whom its assigned.
+
