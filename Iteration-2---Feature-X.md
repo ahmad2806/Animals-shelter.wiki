@@ -6,3 +6,12 @@
 [Developer Manual](https://github.com/ahmad2806/Animals-shelter/wiki/Development-Manual)
 
 [issues list](https://github.com/ahmad2806/Animals-shelter/issues)
+
+## Iteration Goals
+* make the functionality for view/edit/remove Volunteers
+* make the functionality for view/add new users 
+* make the functionality for remove/Edit new Users
+* make the routes for all the application
+* creating the functionality for adding volunteer Form with 13 input text required
+* make functionality for Event feature
+
