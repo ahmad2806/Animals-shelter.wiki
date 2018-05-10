@@ -5,7 +5,7 @@
 
 [Developer Manual](https://github.com/ahmad2806/Animals-shelter/wiki/Development-Manual)
 
-[issues list](https://github.com/ahmad2806/Animals-shelter/issues)
+[issues list](https://github.com/ahmad2806/Animals-shelter/milestone/3)
 
 ## Iteration Goals
 * make the functionality for view/edit/remove Volunteers
