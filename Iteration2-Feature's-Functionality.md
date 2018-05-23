@@ -26,11 +26,11 @@ we estimate the work will take 16 days
 
 ### make the functionality for view/add new users: [#24](https://github.com/ahmad2806/Animals-shelter/issues/24)
 1. in this section will actualize the functionality to add new users for the system.
-1. only the admin can add new users.
+2. only the admin can add new users.
 
 ### make the functionality for remove/Edit new Users: [#23](https://github.com/ahmad2806/Animals-shelter/issues/23)
 1. in this section will actualize the functionality to remove/edit new users for the system.
-1. only the admin can make changes on the added users.
+2. only the admin can make changes on the added users.
 
 ### make the routes for all the application.[#22](https://github.com/ahmad2806/Animals-shelter/issues/22)
 
@@ -54,3 +54,9 @@ Methods and tools: In order to enable to test our application we have used fireb
 Conclusions Iteration 2: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
 ## Next Iteration Planning
+1. create the api using node.js and express to connect with the database.
+2. finishing the donors models and its functionality.
+3. connect the system with the data-base.
+4. re-check all the design for the website making sure it works correct on different screen sizes.
+5. write notes on the code so everyone can understand what each method does.
+
