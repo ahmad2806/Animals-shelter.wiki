@@ -48,6 +48,9 @@ we estimate the work will take 1 week.
 
 1. each user will have his username and password so can access the system.
 
+## Screen shots for the board and the milestone
+* ![MVP-board](https://i.imgur.com/biW17W2.png)
+  ![MVP-milestone](https://i.imgur.com/R5ZdWne.png)
 ## Meeting Summaries
 
 In this session we distribute roles of team members, and open a progress table to track project tasks. each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
