@@ -38,6 +38,10 @@ we estimate the work will take 16 days
 
 ### make functionality for Event feature. [#21](https://github.com/ahmad2806/Animals-shelter/issues/21)
 
+## Screen shots and board
+* ![iter2-board](https://i.imgur.com/LLd3Cdl.png)
+![iter2-milestone](https://i.imgur.com/lkt0lku.png)
+
 ## Meeting Summaries
 We discussed the whole iteration with the client mainly by phone and e-mail.
 
