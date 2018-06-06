@@ -71,6 +71,11 @@ Methods and tools: In order to enable to test our application we have used fireb
 
 Conclusions Iteration 1: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
+## Course Material
+
+The materials of the lecture and the practice greatly helped us in this round especially the practice: Opening FireBase connection and uploading images to FireBase.
+
+
 ## Next Iteration Planning
 [Iteration 2](https://github.com/ahmad2806/Animals-shelter/wiki/Iteration2-Feature's-Functionality)
 1. make the functionality for the features of volunteer model.
