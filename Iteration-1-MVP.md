@@ -74,6 +74,7 @@ Conclusions Iteration 1: We have set several tasks for ourselves and have been a
 ## Course Material
 
 The materials of the lecture and the practice greatly helped us in this round especially the practice: Opening FireBase connection and uploading images to FireBase.
+also we learned how to use routes to move from page to page without refresh which help us making all the routes for our application.
 
 
 ## Next Iteration Planning
