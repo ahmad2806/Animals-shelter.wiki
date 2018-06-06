@@ -57,6 +57,10 @@ Methods and tools: In order to enable to test our application we have used fireb
 ## Iteration Conclusions
 Conclusions Iteration 2: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
+## Course Material 
+
+We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects 
+
 ## Next Iteration Planning
 1. create the api using node.js and express to connect with the database.
 2. finishing the donors models and its functionality.
