@@ -47,11 +47,11 @@ The course of work was divided as follows:
 Methods and tools: In order to enable to test our application we have used firebase and angular.
 
 ## Iteration Conclusions
-Conclusions Iteration 2: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
+Conclusions Iteration 3: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
 ## Course Material 
 
-We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects 
+Many things we had learned in this iteration, the most important thing is about database and how it works and how to connect the data with the database.
 
 ## Next Iteration Planning
 1. redesign the app backgrounds and colors in the app.
