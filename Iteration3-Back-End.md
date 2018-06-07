@@ -18,7 +18,7 @@
 In this section we also divided the mission according to each member skills, you can check the [issues](https://github.com/ahmad2806/Animals-shelter/milestone/4) to whom its assigned.
 
 ## Task Management
-we estimate the work will take 16 days
+we estimate the work will take 15 days
 
 ### make the functionality for view/edit/remove Volunteers:[#25](https://github.com/ahmad2806/Animals-shelter/issues/25)
  In other words who has the permission for volunteer model will have the functionality to view/edit/remove on the volunteer list.
