@@ -31,7 +31,7 @@ we estimate the work will take 15 days
 ### connect the system with the database[#18](https://github.com/ahmad2806/Animals-shelter/issues/18)
 
 ## Screen shots and board
-* ![iter3-board](https://imgur.com/pcjfUB1)
+* ![iter3-board](https://i.imgur.com/V5kdI98.png)
 ![iter3-milestone](https://i.imgur.com/1kIiJr6.png)
 
 ## Meeting Summaries
