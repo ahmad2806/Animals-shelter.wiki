@@ -32,7 +32,7 @@ we estimate the work will take 15 days
 
 ## Screen shots and board
 * ![iter3-board](https://imgur.com/pcjfUB1)
-![iter3-milestone](https://imgur.com/1kIiJr6)
+![iter3-milestone](https://i.imgur.com/1kIiJr6.png)
 
 ## Meeting Summaries
 We discussed the whole iteration with the client mainly by phone and e-mail.
