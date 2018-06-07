@@ -20,7 +20,7 @@ In this section we also divided the mission according to each member skills, you
 ## Task Management
 we estimate the work will take 15 days
 
-### create an api using node.js to connect with the DB[#26](https://github.com/ahmad2806/Animals-shelter/issues/26)
+### create an api using node.js to connect with the DB: [#26](https://github.com/ahmad2806/Animals-shelter/issues/26)
  In this section we need to create api to connect the data with a database (using node.js)
 
 ### creating the reminder and notifications for coming soon events: [#17](https://github.com/ahmad2806/Animals-shelter/issues/17)
