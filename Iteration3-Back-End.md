@@ -35,7 +35,7 @@ we estimate the work will take 15 days
 ![iter3-milestone](https://i.imgur.com/1kIiJr6.png)
 
 ## Meeting Summaries
-We discussed the whole iteration with the client mainly by phone and e-mail.
+We informed the client about progress (mainly by phone and e-mail), and he didn't had anything to add.
 
 ## Retrospective
 We have added and improved functions the design of the system. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
@@ -54,9 +54,8 @@ Conclusions Iteration 2: We have set several tasks for ourselves and have been a
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects 
 
 ## Next Iteration Planning
-1. create the api using node.js and express to connect with the database.
-2. finishing the donors models and its functionality.
-3. connect the system with the data-base.
-4. re-check all the design for the website making sure it works correct on different screen sizes.
-5. write notes on the code so everyone can understand what each method does.
+1. redesign the app backgrounds and colors in the app.
+2. test the functionality of all the project to make sure it doesn't effect the client information.
+3. creating a full CRM model for donors and adopted animals.
+
 
