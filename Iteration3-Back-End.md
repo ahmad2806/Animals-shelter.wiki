@@ -20,26 +20,19 @@ In this section we also divided the mission according to each member skills, you
 ## Task Management
 we estimate the work will take 15 days
 
-### make the functionality for view/edit/remove Volunteers:[#25](https://github.com/ahmad2806/Animals-shelter/issues/25)
- In other words who has the permission for volunteer model will have the functionality to view/edit/remove on the volunteer list.
+### create an api using node.js to connect with the DB[#26](https://github.com/ahmad2806/Animals-shelter/issues/26)
+ In this section we need to create api to connect the data with a database (using node.js)
 
-### make the functionality for view/add new users: [#24](https://github.com/ahmad2806/Animals-shelter/issues/24)
-1. in this section will actualize the functionality to add new users for the system.
-2. only the admin can add new users.
+### creating the reminder and notifications for coming soon events: [#17](https://github.com/ahmad2806/Animals-shelter/issues/17)
+ In other words we need to create a way to notify the user when there is an event.
 
-### make the functionality for remove/Edit new Users: [#23](https://github.com/ahmad2806/Animals-shelter/issues/23)
-1. in this section will actualize the functionality to remove/edit new users for the system.
-2. only the admin can make changes on the added users.
+### creating the api for camera if the user wanted to capture an image for the volunteer: [#16](https://github.com/ahmad2806/Animals-shelter/issues/16)
 
-### make the routes for all the application.[#22](https://github.com/ahmad2806/Animals-shelter/issues/22)
-
-### creating the functionality for adding volunteer Form with 13 input text required [#15](https://github.com/ahmad2806/Animals-shelter/issues/15)
-
-### make functionality for Event feature. [#21](https://github.com/ahmad2806/Animals-shelter/issues/21)
+### connect the system with the database[#18](https://github.com/ahmad2806/Animals-shelter/issues/18)
 
 ## Screen shots and board
-* ![iter2-board](https://i.imgur.com/LLd3Cdl.png)
-![iter2-milestone](https://i.imgur.com/lkt0lku.png)
+* ![iter3-board](https://imgur.com/a/tdAFSmR)
+![iter3-milestone](https://imgur.com/a/O9efCJH)
 
 ## Meeting Summaries
 We discussed the whole iteration with the client mainly by phone and e-mail.
