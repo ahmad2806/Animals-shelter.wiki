@@ -21,15 +21,13 @@ In this section we also divided the mission according to each member skills, you
 we estimate the work will take 15 days
 
 ### create an api using node.js to connect with the DB: [#26](https://github.com/ahmad2806/Animals-shelter/issues/26)
- In this section we need to create api to connect the data with a database (using node.js)
+ In this section we need to create api to connect the system with a database (using node.js)
 
 ### creating the reminder and notifications for coming soon events: [#17](https://github.com/ahmad2806/Animals-shelter/issues/17)
- In other words we need to create a way to notify the user when there is an event.
+ In other words we will connect the events to a method which will make a notify for daily events.
 
-### creating the api for camera if the user wanted to capture an image for the volunteer: [#16](https://github.com/ahmad2806/Animals-shelter/issues/16)
-
-### connect the system with the database[#18](https://github.com/ahmad2806/Animals-shelter/issues/18)
-
+### connect the system with the database [#18](https://github.com/ahmad2806/Animals-shelter/issues/18)
+ send some beginning data
 ## Screen shots and board
 * ![iter3-board](https://i.imgur.com/V5kdI98.png)
 ![iter3-milestone](https://i.imgur.com/1kIiJr6.png)
