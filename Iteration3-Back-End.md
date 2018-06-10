@@ -51,9 +51,6 @@ Conclusions Iteration 3: We have set several tasks for ourselves and have been a
 
 Many things we had learned in this iteration, the most important thing is about database and how it works and how to connect the data with the database.
 
-## Next Iteration Planning
-1. redesign the app backgrounds and colors in the app.
-2. test the functionality of all the project to make sure it doesn't effect the client information.
-3. creating a full CRM model for donors and adopted animals.
+
 
 
