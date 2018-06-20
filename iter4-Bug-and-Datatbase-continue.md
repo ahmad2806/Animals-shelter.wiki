@@ -24,8 +24,9 @@ In this section we also divided the mission according to each member skills, you
 ## Task Management
 we estimate the work will take 7-days.
 
+* back log missions and sprint images
 ![back log missions and sprint images](https://image.ibb.co/ddkOcy/back_log.png)
-
+* iteration Done
 ![iteration Done](https://image.ibb.co/ckb1VJ/board.png)
 
 ## Meeting Summaries
