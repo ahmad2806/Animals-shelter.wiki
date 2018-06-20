@@ -24,7 +24,6 @@ In this section we also divided the mission according to each member skills, you
 ## Task Management
 we estimate the work will take 7-days.
 
-
 ## Meeting Summaries
 We informed the client about progress (mainly by phone and e-mail), and he didn't had anything to add.
 
