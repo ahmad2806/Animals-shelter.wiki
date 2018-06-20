@@ -32,18 +32,18 @@ In this iteration we will:
 Focus on testing.
 Adding "real" data to DB and storage, before delivering the product away.
 
-##Working as a team:
+## Working as a team:
 Team work is simplify the work in the project, all the ream members stay in touch to see each others progress and provide help when needed. we progress as much as possible in each iteration achieve our commitments to the client.
 
-##Lessons from the lecture or practice:
+## Lessons from the lecture or practice:
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
 
-###Delivery:
+### Delivery:
 *The product will be delivered as a URL to client and the database will contain only the admin user so he can access to the system and start working on.
 *The code and the documentation will be delivered in this GitHub repository.
 *User Manual with instruction to how installing the application and how to use the application and how to use the website.
 
-##Process, Methods & Tools
+## Process, Methods & Tools
 The work of course was divided as follows:
 * starting with actualizing the main code and the design. 
 * actualizing the functionality of the main issue functions  
@@ -52,9 +52,9 @@ Methods and tools: In order to enable to test our application we have used fireb
 ## Iteration Conclusions
 Conclusions Iteration 3: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
-##Project Summery:
+## Project Summery:
 
-##Work process:
+## Work process:
 *The work process through the project was done in Agile.
 *Each iteration was 1-2 week/s
 *We met the client at the end of each iteration.
