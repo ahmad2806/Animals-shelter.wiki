@@ -44,9 +44,8 @@ Team work is simplify the work in the project, all the team members stay in touc
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
 
 ### Delivery:
-*The product will be delivered as a URL to client and the database will contain only the admin user so he can access to the system and start working on.
-*The code and the documentation will be delivered in this GitHub repository.
-*User Manual with instruction to how installing the application and how to use the application and how to use the website.
+* The product will be delivered as a URL to client and the database will contain only the admin user so he can access to the system and start working on.
+* The code and the documentation will be delivered in this GitHub repository.
 
 ## Process, Methods & Tools
 The work of course was divided as follows:
@@ -64,7 +63,8 @@ Conclusions Iteration 4: We have set several tasks for ourselves and have been a
 * We met the client at the end of each iteration.
 * This work process was perfect for the team and gave us a feedback from the client every two weeks.
 
-
+## Future plans for the product:
+We do have plan to continue the project in the future (after the exams), we want to develop some functions in the server side to work more faster in http request.
 
 
 
