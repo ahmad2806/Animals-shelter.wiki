@@ -57,7 +57,6 @@ Methods and tools: In order to enable to test our application we have used fireb
 ## Iteration Conclusions
 Conclusions Iteration 4: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
-# Project Summery:
 
 ## Work process:
 * The work process through the project was done in Agile.
