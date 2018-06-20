@@ -38,7 +38,7 @@ Focus on testing.
 Adding "real" data to DB and storage, before delivering the product away.
 
 ## Working as a team:
-Team work is simplify the work in the project, all the ream members stay in touch to see each others progress and provide help when needed. we progress as much as possible in each iteration achieve our commitments to the client.
+Team work is simplify the work in the project, all the team members stay in touch to see each others progress and provide help when needed. we progress as much as possible in each iteration achieve our commitments to the client.
 
 ## Lessons from the lecture or practice:
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
