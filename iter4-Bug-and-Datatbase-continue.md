@@ -56,7 +56,7 @@ Conclusions Iteration 4: We have set several tasks for ourselves and have been a
 
 ## Work process:
 *The work process through the project was done in Agile.
-*Each iteration was 1-2 week/s
+*Each iteration was 1-2 week/s.
 *We met the client at the end of each iteration.
 *This work process was perfect for the team and gave us a feedback from the client every two weeks.
 
